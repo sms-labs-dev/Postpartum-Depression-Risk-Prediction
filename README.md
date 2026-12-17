@@ -72,106 +72,307 @@ See [saved research results](results/reproduction/) for the underlying aggregate
 
 ## 5. Getting started (Windows)
 
-Choose one of the two methods below after completing this common setup.
+Choose one of the following methods.
 
-| Method | Choose this if you want to… |
+| Method | Purpose |
 |---|---|
-| [Method 1 — Run the website](#6-method-1--run-the-website-without-training) | Test predictions immediately using the included trained model. No notebook or training needed. |
-| [Method 2 — Train and run from the notebook](#7-method-2--train-the-model-and-run-the-website) | Reproduce the approved model, evaluation, explainability and website from the included datasets. |
+| [Method 1 — Run the website](#6-method-1--run-the-website-without-training) | Use the supplied trained model without training or Jupyter Notebook. |
+| [Method 2 — Train and run from the notebook](#7-method-2--train-the-model-and-run-the-website) | Train the approved model from the original datasets and generate the website. |
 
-### Step 1 — Download the project
+### Download the project
 
-1. At the top of this GitHub repository, click the green **Code** button.
-2. Select **Download ZIP** and extract the downloaded ZIP using **Extract All**.
-3. Open the extracted project folder. You should see `PPD_Prediction.ipynb`, `Data/`, `models/`, `requirements.txt` and `launch_website_xai.py` together. If there is an extra outer folder, open the inner folder containing these files.
+1. Click the green **Code** button at the top of this repository.
+2. Select **Download ZIP**.
+3. Right-click the downloaded ZIP file and select **Extract All**.
+4. Open the extracted project folder.
 
-### Step 2 — Prepare Python
+### Downloaded project structure
 
-The tested environment uses **Python 3.14.6**. If you already have that exact version in Anaconda, you can use its activated environment. Otherwise, obtain the matching Windows Python release from [python.org/downloads](https://www.python.org/downloads/) and make Python available in your terminal. Other Python versions are not supported by the current bundle's runtime checks.
+![Downloaded project structure](assets/setup/File_contain.png)
 
-### Step 3 — Open a terminal in the project folder
+The complete downloaded project supports both methods.
+You do not need to delete any files.
 
-In Windows File Explorer, open the folder containing `PPD_Prediction.ipynb`. Click the address bar, type `cmd` and press Enter. Alternatively, open Anaconda Prompt and use `cd /d "<your extracted project folder>"` with your actual folder path.
+The smaller folder structures shown below illustrate the
+minimum project files intended for each method.
 
-Check the Python version:
+### Python requirement
 
-```cmd
-python --version
-```
+This project requires **Python 3.14.6**.
 
-It must report `Python 3.14.6`. If it does not, select the correct Python installation or activate the matching Anaconda environment before continuing.
+If you already have this exact version in Anaconda,
+you may use its compatible activated environment.
 
-### Step 4 — Create an isolated environment (recommended)
+Otherwise, obtain the matching Windows Python release from
+[python.org/downloads](https://www.python.org/downloads/).
 
-From the same terminal, with the correct Python version active:
+Make sure Python is available in your terminal.
 
-```cmd
+Internet access is required when installing missing packages.
+
+### Recommended: isolated Python environment
+
+After opening your chosen project folder in a terminal
+and confirming the correct Python version, you may create
+a dedicated environment:
+
+~~~cmd
 python -m venv .venv
 .venv\Scripts\activate.bat
 python --version
-```
+~~~
 
-This keeps project packages separate from other Python projects. If you already have a dedicated compatible Anaconda environment, you may use it instead of creating `.venv`. Keep this environment active while following either method. No administrator access should be needed for a writable project folder. Internet access is required to download missing packages.
+Alternatively, use an existing dedicated Anaconda
+environment with Python 3.14.6.
+
+Keep the compatible environment active while following
+either method.
 
 ## 6. Method 1 — Run the website without training
 
-The trained model, input schema and model metadata are already included in `models/`. Do not run the notebook for this method.
+Use this method to test predictions using the supplied
+trained model.
 
-**Step 1 — Install website dependencies** (first time only):
+No dataset, model training or Jupyter Notebook is required.
 
-```cmd
+### Required files and folder structure
+
+You may use the complete downloaded project directly.
+
+Alternatively, create a folder named `PPD_Website` and
+copy the following nine files into it, preserving
+the folder structure.
+
+![Method 1 required files](assets/setup/Method_1.png)
+
+### Running the website for the first time
+
+**Step 1:** Open the `PPD_Website` folder or the complete
+extracted project folder.
+
+**Step 2:** Type `cmd` in the File Explorer address bar
+and press Enter.
+
+Alternatively, open Anaconda Prompt, activate the compatible
+environment and navigate to the project folder.
+
+**Step 3:** Check the Python version.
+
+~~~cmd
+python --version
+~~~
+
+This project requires **Python 3.14.6**.
+
+Activate the compatible environment before continuing.
+You may use the isolated environment described in Section 5.
+
+**Step 4:** Install the required packages.
+
+~~~cmd
 python -m pip install -r requirements.txt
-```
+~~~
 
-**Step 2 — Check the model bundle and launch:**
+**Step 5:** Run the website.
 
-```cmd
-python launch_website_xai.py --check
+~~~cmd
 python launch_website_xai.py
-```
+~~~
 
-On Windows, you can also run `Launch_XAI_Website.bat` from the compatible activated environment after installing dependencies. If `.venv` exists in the project folder, the batch launcher can use it directly.
+Alternatively, run `Launch_XAI_Website.bat` from the
+compatible Python environment.
 
-**Step 3 — Test a prediction.** The browser should open automatically. If not, visit [http://127.0.0.1:8501](http://127.0.0.1:8501). Complete all 15 input fields and select **Predict Risk** to view the predicted category, class scores and local XAI explanation. Use fictional inputs for demonstration.
+The website should open automatically in your browser.
 
-**Step 4 — Stop the website.** Return to the terminal and press `Ctrl+C`. To use the website again, activate the same environment and repeat Step 2. There is no need to reinstall packages each time.
+If it does not open automatically, visit:
+
+[http://127.0.0.1:8501](http://127.0.0.1:8501)
+
+Complete all 15 input fields and click **Predict Risk**
+to view the predicted category, class scores and
+local explainability graph.
+
+Use fictional inputs for demonstration.
+
+### Running the website again
+
+Once the Python environment and required packages have
+been set up successfully, there is no need to install
+them again.
+
+Simply double-click `Launch_XAI_Website.bat` if it can
+locate the compatible Python environment.
+
+Otherwise, activate the same environment and run:
+
+~~~cmd
+python launch_website_xai.py
+~~~
+
+### Stopping the website
+
+Return to the terminal running the website and press
+`Ctrl+C`.
 
 ## 7. Method 2 — Train the model and run the website
 
-Use this method to reproduce the approved training workflow from the original datasets. **Use a separate extracted copy if you want to preserve the supplied model and generated results**, because the notebook regenerates and may overwrite them. Stop any running website before training.
+Use this method to train the approved machine learning
+model from the original datasets and automatically
+generate the website.
 
-**Step 1 — Install Jupyter in the active Python 3.14.6 environment:**
+### Required files and folder structure
 
-```cmd
+You may use the complete downloaded project.
+
+Alternatively, create a folder named `PPD_Training` and
+arrange the notebook and two original CSV files as
+shown below.
+
+![Method 2 required files](assets/setup/Method_2.png)
+
+The two CSV files must remain inside the `Data` folder.
+
+Retain the dataset attribution and license documentation
+when copying or redistributing the datasets.
+
+No pre-trained model or existing website files are
+required for the intended notebook training workflow.
+
+**Important:** Use a separate extracted copy if you want
+to preserve the supplied model and generated results.
+Notebook execution may overwrite generated files.
+
+Stop any running website before training.
+
+### Running the notebook for the first time
+
+**Step 1:** Open the `PPD_Training` folder or your separate
+extracted project folder.
+
+**Step 2:** Type `cmd` in the File Explorer address bar
+and press Enter.
+
+Alternatively, open Anaconda Prompt, activate the compatible
+environment and navigate to the project folder.
+
+**Step 3:** Check the Python version.
+
+~~~cmd
+python --version
+~~~
+
+This project requires **Python 3.14.6**.
+
+Activate the compatible environment before continuing.
+You may use the isolated environment described in Section 5.
+
+**Step 4:** Install Jupyter Notebook and IPython Kernel.
+
+~~~cmd
 python -m pip install notebook==7.5.7 ipykernel==6.31.0
+~~~
+
+Register the Python environment as a Jupyter kernel.
+
+~~~cmd
 python -m ipykernel install --user --name ppd-3146 --display-name "Python 3.14.6 (PPD)"
-```
+~~~
 
-**Step 2 — Start Jupyter from the project folder:**
+**Step 5:** Launch Jupyter Notebook.
 
-```cmd
+~~~cmd
 python -m notebook
-```
+~~~
 
-Open `PPD_Prediction.ipynb` in the browser. Select **Python 3.14.6 (PPD)** as the notebook kernel (Kernel → Change Kernel).
+Jupyter Notebook should open in your browser.
 
-**Step 3 — Run the complete notebook.** Select **Kernel → Restart Kernel and Run All Cells** (menu wording may vary).
+**Step 6:** Open `PPD_Prediction.ipynb` and select
+**Python 3.14.6 (PPD)** as the notebook kernel.
 
-Section 0 checks the Python version and all 16 pinned packages before importing the ML libraries. It automatically installs missing or incompatible packages into the active kernel environment. If installation changes any packages, Section 0 deliberately stops execution and asks you to restart the kernel. Select **Restart Kernel and Run All Cells** again. When everything is compatible, training continues without further setup.
+**Step 7:** Run the entire notebook.
 
-Alternatively, install all training dependencies in advance using `python -m pip install -r requirements-training.txt` in the active environment.
+Select:
 
-**Step 4 — Wait for completion.** The notebook automatically:
+**Kernel → Restart Kernel and Run All Cells**
 
-- Reads both original CSVs from `Data/` and performs preprocessing and group-aware splitting.
-- Trains the approved 15-feature stacking model and evaluates the holdout.
-- Generates research tables, figures and explainability results (full SHAP can take time).
-- Exports the trained model, schema, metadata, website code and launcher.
-- Verifies prediction parity and starts the local website in its final code cell.
+Menu wording may vary depending on the Jupyter version.
 
-No separate dataset download, saved model or previous notebook state is required for training. The original feature orders and model configuration are embedded for reproducibility; `RECOMPUTE_FEATURE_RANKING=True` optionally reruns feature ranking. The full historical model-selection search is not repeated.
+Section 0 automatically checks all 16 pinned packages
+and installs missing or incompatible packages into
+the active kernel environment.
 
-**Step 5 — Use the website.** Open [http://127.0.0.1:8501](http://127.0.0.1:8501) if it does not open automatically. To stop the server created by the notebook, execute `website_process.terminate()` in a new code cell in the same running kernel. To skip automatic launch in a future run, set `AUTO_LAUNCH = False` in Section 1 before executing it. After training, you can also use Method 1 with the newly generated bundle.
+If Section 0 installs or updates any packages, restart
+the kernel and run all cells again.
+
+When the environment is compatible, execution continues
+without further package setup.
+
+**Step 8:** Wait for the notebook to complete.
+
+The notebook automatically performs:
+
+- Dataset loading and preprocessing.
+- Group-aware data splitting.
+- Approved 15-feature stacking model training.
+- Model performance evaluation.
+- Research graph and result generation.
+- Explainable AI analysis.
+- Trained model and website file generation.
+- Prediction verification and local website launch.
+
+Full training and SHAP analysis may take some time.
+
+The approved feature order and model configuration are
+embedded for reproducibility. The full historical
+model-selection search is not repeated.
+
+Setting `RECOMPUTE_FEATURE_RANKING = True` optionally
+repeats feature ranking.
+
+**Step 9:** Once execution is complete, the website
+should open automatically in your browser.
+
+If it does not open automatically, visit:
+
+[http://127.0.0.1:8501](http://127.0.0.1:8501)
+
+### Stopping the website
+
+Run the following command in a new notebook code cell
+while the same kernel is running:
+
+~~~python
+website_process.terminate()
+~~~
+
+To disable automatic website launch in a future run,
+set `AUTO_LAUNCH = False` in Section 1 before executing it.
+
+### Running the generated website again
+
+After successful training and website generation,
+there is no need to train the model again.
+
+Use the generated `Launch_XAI_Website.bat` file if it
+can locate the compatible Python environment.
+
+Alternatively, activate the compatible environment and run:
+
+~~~cmd
+python launch_website_xai.py
+~~~
+
+### Method 1 vs Method 2
+
+| Feature | Method 1 | Method 2 |
+|---|---|---|
+| Original datasets required | No | Yes |
+| Jupyter Notebook required | No | Yes |
+| Model training required | No | Yes |
+| Pre-trained model required | Yes | No |
+| Research results regenerated | No | Yes |
+| Local website available | Yes | Yes |
+| Explainable AI available | Yes | Yes |
 
 ## 8. Troubleshooting
 
