@@ -55,25 +55,11 @@ The notebook reads both CSVs in `Data/`, trains the approved stacking configurat
 
 ![Confusion Matrix](assets/reproduction/03_confusion_matrix.png)
 
-### Multiclass ROC Curves
-
-![Multiclass ROC Curves](assets/reproduction/04_roc_curves.png)
-
-### Permutation Feature Importance
-
-![Permutation Feature Importance](assets/reproduction/05_permutation_importance.png)
-
 ### Global SHAP Importance
 
 ![Global SHAP Importance](assets/reproduction/06_global_shap.png)
 
-### Classwise SHAP Analysis
-
-![Classwise SHAP Analysis](assets/reproduction/07_classwise_shap.png)
-
-Received Support ranks first in both global importance methods. Importance is not causation.
-
-See [aggregate results](results/reproduction/).
+See [ROC curves](assets/reproduction/04_roc_curves.png), [global SHAP](assets/reproduction/06_global_shap.png), and [aggregate results](results/reproduction/). Received Support ranks first in both global importance methods. Importance is not causation.
 
 ## Data and limitations
 
