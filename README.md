@@ -39,9 +39,41 @@ The notebook reads both CSVs in `Data/`, trains the approved stacking configurat
 | Macro ROC-AUC | 84.36% |
 | High-risk recall | 85.48% |
 
-![Confusion matrix](assets/reproduction/03_confusion_matrix.png)
+### Final Model Architecture
 
-See [ROC curves](assets/reproduction/04_roc_curves.png), [global SHAP](assets/reproduction/06_global_shap.png), and [aggregate results](results/reproduction/). Received Support ranks first in both global importance methods. Importance is not causation.
+![Final Model Architecture](assets/project_overview/01_final_model_architecture.png)
+
+### Development Dataset Analysis
+
+![Development Dataset Analysis](assets/reproduction/01_development_eda.png)
+
+### Feature–Performance Trade-off
+
+![Feature–Performance Trade-off](assets/project_overview/02_feature_performance_tradeoff.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](assets/reproduction/03_confusion_matrix.png)
+
+### Multiclass ROC Curves
+
+![Multiclass ROC Curves](assets/reproduction/04_roc_curves.png)
+
+### Permutation Feature Importance
+
+![Permutation Feature Importance](assets/reproduction/05_permutation_importance.png)
+
+### Global SHAP Importance
+
+![Global SHAP Importance](assets/reproduction/06_global_shap.png)
+
+### Classwise SHAP Analysis
+
+![Classwise SHAP Analysis](assets/reproduction/07_classwise_shap.png)
+
+Received Support ranks first in both global importance methods. Importance is not causation.
+
+See [aggregate results](results/reproduction/).
 
 ## Data and limitations
 
