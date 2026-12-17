@@ -1,0 +1,13 @@
+{
+  "original_records": 1566,
+  "duplicates_removed": 96,
+  "combined_records": 1470,
+  "development_records": 1176,
+  "holdout_records": 294,
+  "development_groups": 1115,
+  "holdout_groups": 279,
+  "dataset_sha256": {
+    "Postpartum_depression_data.csv": "2217ed629fc92d1449ac36a972f73e90a4ecd6986479678fddc20c4a8f58e846",
+    "PPD_dataset_v3.csv": "451d6ed3c41ca4b5da235df5086913604ee0b700f0914f792ef7c5af54a4724a"
+  }
+}

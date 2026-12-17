@@ -1,0 +1,5 @@
+Candidate,Features,Historical CV Macro F1
+Extra Trees F39,39,0.737661
+Soft Voting F15-C01,15,0.720784
+Stacking F15-C01 (selected),15,0.7191
+LightGBM F10,10,0.637614

@@ -1,0 +1,114 @@
+Postpartum Depression Dataset – Data Dictionary
+
+Column Name	Description	Values / Format
+Patient ID	Unique identifier for each participant	Integer
+
+Age	Age of the mother at time of data collection	18–41 years
+
+Residence	Mother’s place of residence	City, Rural
+
+Education Level	Highest education attained by mother	High School, University, etc.
+
+Marital status	Mother’s marital status	Married, Single, Divorced
+Occupation before latest pregnancy	Mother’s employment before latest pregnancy	Housewife, Student, etc.
+
+Monthly income before latest pregnancy	Mother’s monthly income before pregnancy	None, 5000 to 10000, 10000 to 20000, etc.
+
+Occupation After Your Latest Childbirth	Mother’s employment after childbirth	Housewife, Student, etc.
+
+Current monthly income	Mother’s monthly income after childbirth	None, 5000 to 10000, etc.
+
+Husband's education level	Highest education attained by husband	High School, College, University, etc.
+
+Husband's monthly income	Husband’s monthly income	None, 10000 to 20000, More than 30000, etc.
+
+Addiction	Mother’s addiction history	None, Smoking, Alcohol, etc.
+Total children	Total number of children	Integer (1, 2, …)
+
+Disease before pregnancy	Chronic/non-chronic disease before pregnancy	None, Chronic Disease, Non-Chronic Disease
+
+History of pregnancy loss	Any prior pregnancy loss	None, Yes
+Family type	Type of family	Joint, Nuclear
+
+Number of household members	Total members in household	2 to 5, 6 to 8, 9 or more
+
+Relationship with the in-laws	Quality of relationship	Good, Bad, Friendly, etc.
+
+Relationship with husband	Quality of relationship	Good, Bad, Friendly, etc.
+
+Relationship with the newborn	Mother-newborn relationship	Very good, Good, Neutral, etc.
+
+Relationship between father and newborn	Father-newborn relationship	Very good, Good, Neutral, etc.
+
+Feeling about motherhood	Mother’s emotional feeling toward motherhood	Happy, Neutral, Worried, Afraid, etc.
+
+Recieved Support	Level of support received	High, Medium, Low
+Need for Support	Mother’s perceived need for support	High, Medium, Low, None
+
+Major changes or losses during pregnancy	Major life events during pregnancy	Yes, No
+
+Abuse	Experience of abuse	Yes, No
+
+Trust and share feelings	Mother’s ability to share feelings	Yes, No
+
+Number of the latest pregnancy	Current pregnancy number	Integer (1, 2, …)
+
+Pregnancy length	Duration of pregnancy	9 months, 10 months, etc.
+
+Pregnancy plan	Whether the pregnancy was planned	Yes, No
+
+Regular checkups	Attended regular prenatal checkups	Yes, No
+
+Fear of pregnancy	Fear or anxiety during pregnancy	Yes, No
+
+Diseases during pregnancy	Any disease during pregnancy	None, Chronic disease, Non-Chronic Disease
+
+Age of newborn	Age of the newborn	0 to 6 months, 6 months to 1 year, etc.
+
+Age of immediate older children	Age of older siblings	None, 0 to 6 months, 1yr to 3yr, etc.
+
+Mode of delivery	Delivery method	Normal Delivery, Caesarean Section
+Gender of newborn	Sex of the newborn	Boy, Girl
+
+Birth compliancy	Complications during birth	Yes, No
+
+Breastfeed	Whether the newborn is breastfed	Yes, No
+
+Newborn illness	Any illness in newborn	Yes, No
+
+Worry about newborn	Mother’s concern about newborn	Yes, No
+
+Relax/sleep when newborn is tended	Mother’s rest while tending newborn	Yes, No
+
+Relax/sleep when the newborn is asleep	Mother’s rest while newborn sleeps	Yes, No
+
+Angry after latest child birth	Mother feels anger post-childbirth	Yes, No
+
+Feeling for regular activities	Mother’s ability to perform daily activities	Tired, Worried, Afraid, etc.
+
+Depression before pregnancy (PHQ2)	PHQ-2 screening score before pregnancy	Positive, Negative
+
+Depression during pregnancy (PHQ2)	PHQ-2 screening score during pregnancy	Positive, Negative
+
+PHQ9 Score	PHQ-9 total score postpartum	Integer (0–27)
+
+PHQ9 Result	PHQ-9 severity category	Minimal, Mild, Moderate, Moderately severe, Severe
+EPDS Score	Edinburgh Postnatal Depression Scale score	Integer (0–30)
+
+EPDS Result	EPDS severity category	Low, Medium, High
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

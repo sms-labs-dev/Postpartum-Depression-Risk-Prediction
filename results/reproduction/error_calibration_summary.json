@@ -1,0 +1,9 @@
+{
+  "Brier score (multiclass sum)": 0.40243763030376456,
+  "Log loss": 0.7286357414311329,
+  "Top-score ECE (10 bins)": 0.0611476556496859,
+  "High to low errors": 9,
+  "High to low rate": 0.07258064516129033,
+  "Underestimated": 30,
+  "Overestimated": 50
+}

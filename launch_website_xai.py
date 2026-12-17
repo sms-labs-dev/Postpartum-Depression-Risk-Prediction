@@ -22,7 +22,7 @@ PORT = 8501
 
 STARTUP_TIMEOUT = 60
 
-EXPECTED_HASHES = {'ppd_inference.py': 'bb259d9016d9bb4f4ad153dc9a7458020fdab5865ed6b1c38ded4f9f2fefe64f', 'models/ppd_model.joblib': 'bcccb4ce91ac594b3eb1ed80a2b7f6e7a9bea28435482189ac11331730c1158e', 'models/input_schema.json': 'f1881c9b804b1b675490ad5a72a72c195cede181e099cf8bf1ff3deb178d898c', 'models/model_metadata.json': '449d75cc557c948fa3c74ca2c4ed531b481fc72bd8a812ca4577d5bf62660142', 'ppd_explainability_v2.py': '9a2c6b6437427b32a3cb62f75c6f5cd5bc536b472efc097d9be3f2211482c12b', 'app_xai.py': 'f80827c5d699f7b5457b9568e997e4f68bba83525245bf319987a895072c0b47'}
+EXPECTED_HASHES = {'models/ppd_model.joblib': 'ec8d7815a9cbe170ac8b56b2dd93f144fef31c8191f665fc4fe17927440e0b58', 'models/input_schema.json': '6bbed4d74a54f3ccb25c3df9685502a6635a2c5975ca8ae24d8f12864732df7d', 'models/model_metadata.json': '73a2db52111f3123d88dd5e76bdb3445eb0eb6e596de4a1a376a91b1889656a1', 'ppd_inference.py': 'bb259d9016d9bb4f4ad153dc9a7458020fdab5865ed6b1c38ded4f9f2fefe64f', 'ppd_explainability_v2.py': '9a2c6b6437427b32a3cb62f75c6f5cd5bc536b472efc097d9be3f2211482c12b', 'app_xai.py': 'cb3b98c6a8f0fb6459daf77eb9c64053ba852026e47d4250855ac3acf8feb198'}
 EXPECTED_STREAMLIT = '1.58.0'
 EXPECTED_ALTAIR = '6.0.0'
 

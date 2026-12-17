@@ -1,7 +1,4 @@
-# Python version: 3.14.6
-# Verified inference dependency versions
-# Not a complete transitive dependency lock
-
+# Python 3.14.6
 numpy==2.4.6
 pandas==3.0.3
 scipy==1.18.0

@@ -1,0 +1,7 @@
+{
+  "sample_per_class": 50,
+  "max_evals": 620,
+  "background_records": 24,
+  "pilot_records": 9,
+  "seed": 42
+}

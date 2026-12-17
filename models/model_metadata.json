@@ -1,0 +1,113 @@
+{
+  "metadata_version": 1,
+  "project_name": "Postpartum Depression Risk Prediction",
+  "candidate_id": "ENS|Stacking|F15-C01",
+  "model_name": "Stacking Ensemble",
+  "model_file": "ppd_model.joblib",
+  "schema_file": "input_schema.json",
+  "model_sha256": "ec8d7815a9cbe170ac8b56b2dd93f144fef31c8191f665fc4fe17927440e0b58",
+  "schema_sha256": "6bbed4d74a54f3ccb25c3df9685502a6635a2c5975ca8ae24d8f12864732df7d",
+  "configuration_sha256": "4bc2608f0b62ccc1861548b4c276f545887235f1b9d3ef0a5cc4bed4453548e2",
+  "model_size_bytes": 6601842,
+  "input_feature_count": 15,
+  "feature_order": [
+    "Relationship with the in-laws",
+    "Recieved Support",
+    "Need for Support",
+    "Relationship with husband",
+    "Disease before pregnancy",
+    "Trust and share feelings",
+    "Diseases during pregnancy",
+    "Fear of pregnancy",
+    "Major changes or losses during pregnancy",
+    "Education Level",
+    "Depression during pregnancy (PHQ2)",
+    "Total children",
+    "Relationship between father and newborn",
+    "Age of immediate older children",
+    "Husband's education level"
+  ],
+  "base_model_order": [
+    "XGBoost",
+    "Extra Trees",
+    "Random Forest"
+  ],
+  "meta_learner": "Logistic Regression",
+  "meta_feature_order": [
+    "XGBoost__class_0",
+    "XGBoost__class_1",
+    "XGBoost__class_2",
+    "Extra Trees__class_0",
+    "Extra Trees__class_1",
+    "Extra Trees__class_2",
+    "Random Forest__class_0",
+    "Random Forest__class_1",
+    "Random Forest__class_2"
+  ],
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "risk_mapping": {
+    "0": "Low Risk",
+    "1": "Medium Risk",
+    "2": "High Risk"
+  },
+  "decision_rule": "Maximum class probability",
+  "development_records": 1176,
+  "development_groups": 1115,
+  "retrospective_holdout": {
+    "records": 294,
+    "groups": 279,
+    "previously_accessed": true,
+    "metrics": {
+      "Accuracy": 0.7278911564625851,
+      "Balanced Accuracy": 0.7085573476702508,
+      "Macro Precision": 0.7166871595865406,
+      "Macro Recall": 0.7085573476702508,
+      "Macro F1-score": 0.7107804663107201,
+      "Weighted F1-score": 0.7248724142919036,
+      "Macro ROC-AUC": 0.8435809814496261,
+      "Low Risk Recall": 0.6333333333333333,
+      "Medium Risk Recall": 0.6375,
+      "High Risk Recall": 0.8548387096774194
+    }
+  },
+  "input_validation": {
+    "missing_fields": "reject",
+    "extra_fields": "reject",
+    "unknown_categories": "reject",
+    "empty_values": "reject",
+    "null_values": "reject",
+    "non_string_values": "reject",
+    "automatic_category_conversion": false,
+    "automatic_imputation": false
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.4.1",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.5.0"
+    }
+  },
+  "intended_use": "Academic research demonstration",
+  "limitations": [
+    "Not a clinical diagnostic system.",
+    "Retrospective holdout only; external validation required.",
+    "No fairness certification."
+  ],
+  "clinical_validation_established": false,
+  "fairness_certification": false,
+  "public_deployment_approved": false,
+  "research_findings": {
+    "permutation_top": "Recieved Support",
+    "shap_top": "Recieved Support"
+  }
+}

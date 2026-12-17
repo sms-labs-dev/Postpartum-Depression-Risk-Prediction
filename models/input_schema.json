@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "candidate_id": "ENS|Stacking|F15-C01",
+  "configuration_sha256": "4bc2608f0b62ccc1861548b4c276f545887235f1b9d3ef0a5cc4bed4453548e2",
+  "model_sha256": "ec8d7815a9cbe170ac8b56b2dd93f144fef31c8191f665fc4fe17927440e0b58",
+  "input_feature_count": 15,
+  "feature_order": [
+    "Relationship with the in-laws",
+    "Recieved Support",
+    "Need for Support",
+    "Relationship with husband",
+    "Disease before pregnancy",
+    "Trust and share feelings",
+    "Diseases during pregnancy",
+    "Fear of pregnancy",
+    "Major changes or losses during pregnancy",
+    "Education Level",
+    "Depression during pregnancy (PHQ2)",
+    "Total children",
+    "Relationship between father and newborn",
+    "Age of immediate older children",
+    "Husband's education level"
+  ],
+  "features": [
+    {
+      "position": 1,
+      "name": "Relationship with the in-laws",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "bad",
+        "friendly",
+        "good",
+        "neutral",
+        "poor"
+      ],
+      "learned_categories": [
+        "bad",
+        "friendly",
+        "good",
+        "neutral",
+        "poor"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 2,
+      "name": "Recieved Support",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "learned_categories": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 3,
+      "name": "Need for Support",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "high",
+        "low",
+        "medium",
+        "none"
+      ],
+      "learned_categories": [
+        "high",
+        "low",
+        "medium",
+        "none"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 4,
+      "name": "Relationship with husband",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "bad",
+        "friendly",
+        "good",
+        "neutral",
+        "poor"
+      ],
+      "learned_categories": [
+        "bad",
+        "friendly",
+        "good",
+        "neutral",
+        "poor"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 5,
+      "name": "Disease before pregnancy",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "chronic disease",
+        "non-chronic disease",
+        "none"
+      ],
+      "learned_categories": [
+        "__MISSING__",
+        "chronic disease",
+        "non-chronic disease",
+        "none"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 6,
+      "name": "Trust and share feelings",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "no",
+        "yes"
+      ],
+      "learned_categories": [
+        "__MISSING__",
+        "no",
+        "yes"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 7,
+      "name": "Diseases during pregnancy",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "chronic disease",
+        "non-chronic disease",
+        "none"
+      ],
+      "learned_categories": [
+        "chronic disease",
+        "non-chronic disease",
+        "none"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 8,
+      "name": "Fear of pregnancy",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "no",
+        "yes"
+      ],
+      "learned_categories": [
+        "no",
+        "yes"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 9,
+      "name": "Major changes or losses during pregnancy",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "no",
+        "yes"
+      ],
+      "learned_categories": [
+        "no",
+        "yes"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 10,
+      "name": "Education Level",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "college",
+        "high school",
+        "none",
+        "primary school",
+        "university"
+      ],
+      "learned_categories": [
+        "college",
+        "high school",
+        "none",
+        "primary school",
+        "university"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 11,
+      "name": "Depression during pregnancy (PHQ2)",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "negative",
+        "positive"
+      ],
+      "learned_categories": [
+        "negative",
+        "positive"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 12,
+      "name": "Total children",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "more than two",
+        "one",
+        "two"
+      ],
+      "learned_categories": [
+        "more than two",
+        "one",
+        "two"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 13,
+      "name": "Relationship between father and newborn",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "bad",
+        "good",
+        "neutral",
+        "very good"
+      ],
+      "learned_categories": [
+        "bad",
+        "good",
+        "neutral",
+        "very good"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 14,
+      "name": "Age of immediate older children",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "13yr or more",
+        "1yr to 3yr",
+        "4yr to 6yr",
+        "7yr to 12yr",
+        "none"
+      ],
+      "learned_categories": [
+        "13yr or more",
+        "1yr to 3yr",
+        "4yr to 6yr",
+        "7yr to 12yr",
+        "none"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    },
+    {
+      "position": 15,
+      "name": "Husband's education level",
+      "type": "categorical",
+      "data_type": "string",
+      "required": true,
+      "allowed_categories": [
+        "college",
+        "high school",
+        "none",
+        "primary school",
+        "university"
+      ],
+      "learned_categories": [
+        "college",
+        "high school",
+        "none",
+        "primary school",
+        "university"
+      ],
+      "missing_allowed": false,
+      "unknown_allowed": false
+    }
+  ],
+  "validation_policy": {
+    "missing_fields": "reject",
+    "extra_fields": "reject",
+    "unknown_categories": "reject",
+    "empty_values": "reject",
+    "null_values": "reject",
+    "non_string_values": "reject",
+    "automatic_category_conversion": false,
+    "automatic_imputation": false
+  }
+}
