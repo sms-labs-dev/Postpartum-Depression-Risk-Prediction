@@ -1,0 +1,14 @@
+# Postpartum Depression Prediction V2
+# Verified website runtime dependencies
+# Python version: 3.14.6
+# Exact versions verified in the local environment
+
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+xgboost==3.4.1
+joblib==1.5.3
+threadpoolctl==3.5.0
+streamlit==1.58.0
+altair==6.0.0
